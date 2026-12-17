@@ -9,7 +9,8 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Lucas Hess",
-  description: "Desarrollador web fullstack junior en Buenos Aires.",
+  description:
+    "Desarrollador web fullstack junior en Buenos Aires. Interfaces, servicios e integración de inteligencia artificial.",
 };
 
 export default function RootLayout({
