@@ -23,9 +23,9 @@ export default function LandingPage() {
               <span>Potenciado por Inteligencia Artificial</span>
             </div>
             
-            <h1 className="mb-6 text-balance text-4xl font-bold tracking-tight text-foreground md:text-5xl lg:text-6xl">
+            <h1 className="mb-6 text-4xl font-bold tracking-tight text-foreground md:text-5xl lg:text-6xl">
               Transforma tus ideas técnicas en{" "}
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <span className="inline-block bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent">
                 contenido profesional
               </span>
             </h1>
