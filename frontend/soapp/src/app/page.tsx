@@ -16,7 +16,8 @@ const copy = {
     intro:
       "Desarrollo interfaces y servicios con React, Next.js, TypeScript y Node.js. Integro modelos de lenguaje y agentes para automatizar texto, conversaciones y tareas operativas.",
     stackLabel: "Stack",
-    stack: "React, Next.js, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Python y Groq.",
+    stack:
+      "React, Next.js, TypeScript, JavaScript, Node.js, Express, Prisma, PostgreSQL, Python, Groq y Vercel AI SDK.",
     aiLabel: "Inteligencia artificial",
     ai: [
       {
@@ -27,11 +28,17 @@ const copy = {
       {
         title: "Agentes",
         detail:
-          "Agentes desarrollados en Python. Siguen reglas definidas, atienden conversaciones por WhatsApp y generan planillas en Excel.",
+          "Agentes en Python y en Next.js, con Vercel AI SDK y Groq. Siguen reglas definidas, atienden conversaciones por WhatsApp o en la web, consultan datos y generan planillas en Excel.",
       },
     ],
     projectsLabel: "Proyectos",
     projects: [
+      {
+        href: "https://github.com/LuH3ss/agent-reservas",
+        name: "Agente de reservas",
+        detail:
+          "Asistente para reservar mesas, con Next.js, Vercel AI SDK, Groq, Prisma y PostgreSQL.",
+      },
       {
         href: "https://lucashess.com.ar",
         name: "lucashess.com.ar",
@@ -51,7 +58,8 @@ const copy = {
     intro:
       "I build interfaces and services with React, Next.js, TypeScript, and Node.js. I integrate language models and agents to automate text, conversations, and operational tasks.",
     stackLabel: "Stack",
-    stack: "React, Next.js, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Python, and Groq.",
+    stack:
+      "React, Next.js, TypeScript, JavaScript, Node.js, Express, Prisma, PostgreSQL, Python, Groq, and the Vercel AI SDK.",
     aiLabel: "Artificial intelligence",
     ai: [
       {
@@ -62,11 +70,17 @@ const copy = {
       {
         title: "Agents",
         detail:
-          "Agents built in Python. They follow defined rules, handle WhatsApp conversations, and generate Excel spreadsheets.",
+          "Agents in Python and Next.js, using the Vercel AI SDK and Groq. They follow defined rules, handle WhatsApp or web conversations, query data, and generate Excel spreadsheets.",
       },
     ],
     projectsLabel: "Projects",
     projects: [
+      {
+        href: "https://github.com/LuH3ss/agent-reservas",
+        name: "Reservation agent",
+        detail:
+          "Table reservation assistant, built with Next.js, the Vercel AI SDK, Groq, Prisma, and PostgreSQL.",
+      },
       {
         href: "https://lucashess.com.ar",
         name: "lucashess.com.ar",
