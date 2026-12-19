@@ -34,7 +34,7 @@ const copy = {
     projectsLabel: "Proyectos",
     projects: [
       {
-        href: "https://github.com/LuH3ss/agent-reservas",
+        href: "https://agent-reservas.vercel.app",
         name: "Agente de reservas",
         detail:
           "Asistente para reservar mesas, con Next.js, Vercel AI SDK, Groq, Prisma y PostgreSQL.",
@@ -76,7 +76,7 @@ const copy = {
     projectsLabel: "Projects",
     projects: [
       {
-        href: "https://github.com/LuH3ss/agent-reservas",
+        href: "https://agent-reservas.vercel.app",
         name: "Reservation agent",
         detail:
           "Table reservation assistant, built with Next.js, the Vercel AI SDK, Groq, Prisma, and PostgreSQL.",
